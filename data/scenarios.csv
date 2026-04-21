@@ -1,0 +1,3 @@
+scenario,delayMs
+baseline,25
+stress-lite,80

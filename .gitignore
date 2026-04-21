@@ -1,0 +1,4 @@
+results/*.jtl
+results/*.log
+results/dashboard/
+__pycache__/
